@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/checkout.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/META-INF/context.xml</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/HomeServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/AdminProductServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/common/admin-sidebar.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/OrderServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/Category.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/order-history.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/CartItem.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/dao/ProductDAO.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/CheckoutServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/dao/CartDAO.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/CartServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/home.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/ProductDetailServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/dao/OrderDAO.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/admin/dashboard.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/RegisterServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/login.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/common/footer.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/index.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/dao/CategoryDAO.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/cart.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/admin/product-form.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/Review.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/OrderDetail.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/common/header.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/register.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/Brand.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/js/script.js</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/Order.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/order-detail.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/AdminDashboardServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/admin/product-manage.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/dao/BrandDAO.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/SearchServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/order-success.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/search.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/product-detail.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/admin/order-detail.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/utils/EncodingFilter.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/css/style.css</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/web/views/admin/order-manage.jsp</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/Product.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/controller/AdminOrderServlet.java</file>
+            <file>file:/C:/Users/gdtt_/Documents/PROJECT_PRJ/PCS_WEB%20(5)/src/java/model/User.java</file>
+        </group>
+    </open-files>
+</project-private>
